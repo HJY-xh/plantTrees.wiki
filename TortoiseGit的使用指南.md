@@ -8,7 +8,7 @@
 
 ![](https://github.com/HJY-xh/plantTrees/blob/master/Image/TortoiseGit%E7%9A%84%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97/T_clone.png)
 
-​	2）在clone下来的questions文件中增添要分享的问题，请遵循以往的格式
+​	2）在clone下来的questions文件中增添要分享的问题，请遵循以往的[格式](https://github.com/HJY-xh/plantTrees/wiki/%E4%BB%A3%E7%A0%81%E6%94%B9%E5%8A%A8%E6%B5%81%E7%A8%8B%E5%8F%8A%E8%A6%81%E6%B1%82)
 
 
 
